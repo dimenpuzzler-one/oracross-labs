@@ -22,6 +22,9 @@ keywords:
   - time zone history
   - apparent solar time
   - korea standard time
+  - base rates
+  - house systems
+  - five elements
 references:
   - type: dataset
     title: "Birth-Time Uncertainty and Chart Stability Across Bazi, Zi Wei Dou Shu, and Western Astrology"
@@ -50,4 +53,18 @@ references:
     identifiers:
       - type: other
         value: "ORX-LAB-002"
+        description: Internal study identifier
+  - type: dataset
+    title: "Base Rates of Natal Chart Features in Bazi, Zi Wei Dou Shu, and Western Astrology"
+    abstract: "Fixed-grid distribution study counting how often natal chart features occur: an empty Zi Wei ming palace, a missing Bazi element, Placidus vs Whole Sign house mismatches, Ascendant signs at Seoul latitude and planetary retrogrades, over 60 years of birth times."
+    authors:
+      - family-names: Kim
+        given-names: Geonyeob
+    version: 1.0.0
+    date-released: "2026-10-23"
+    license: CC-BY-4.0
+    url: "https://oracross.com/en/labs/natal-distributions"
+    identifiers:
+      - type: other
+        value: "ORX-LAB-003"
         description: Internal study identifier

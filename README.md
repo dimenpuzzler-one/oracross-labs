@@ -12,6 +12,7 @@ in one place, which is rarely done.
 |---|---|---|---|
 | `ORX-LAB-001` | Birth-Time Uncertainty and Chart Stability Across Bazi, Zi Wei Dou Shu, and Western Astrology | 2026-09-06 | [read](https://oracross.com/en/labs/birth-time-sensitivity) |
 | `ORX-LAB-002` | Calendar, Time-Zone, and Solar-Time Boundary Effects in Three Birth-Chart Systems | 2026-09-10 | [read](https://oracross.com/en/labs/time-conventions) |
+| `ORX-LAB-003` | Base Rates of Natal Chart Features in Bazi, Zi Wei Dou Shu, and Western Astrology | 2026-10-23 | [read](https://oracross.com/en/labs/natal-distributions) |
 
 ## Files
 
@@ -23,6 +24,10 @@ datasets/orx-lab-001/README.md          method, results, limits
 datasets/orx-lab-002/observations.csv   one row per (birth time × convention)
 datasets/orx-lab-002/summary.json       aggregated result the website reads
 datasets/orx-lab-002/README.md          method, results, limits
+
+datasets/orx-lab-003/observations.csv   one row per birth time
+datasets/orx-lab-003/summary.json       aggregated result the website reads
+datasets/orx-lab-003/README.md          method, results, limits
 ```
 
 ## Reproducing
